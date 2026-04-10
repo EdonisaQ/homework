@@ -1,0 +1,189 @@
+.app {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.header {
+    background: linear-gradient(90deg, #7f5af0, #8f73f8);
+
+    color: white;
+    padding: 60px 20px;
+}
+
+.header h1 {
+    font-size: 3rem;
+    margin: 0 0 10px 0;
+    font-weight: 700;
+}
+
+.header p {
+    font-size: 1.25rem;
+    margin: 0;
+    opacity: 0.9;
+}
+
+.container {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    background-color: #f9f9ff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.heading {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4b4bff;
+    margin-bottom: 5px;
+}
+
+.paragraph {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.counter {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #e8eaff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: bold;
+    color: #4b4bff;
+    margin: 20px auto;
+}
+
+.button-group .btn {
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.button-group .increase {
+    background-color: #28a745;
+}
+
+.button-group .decrease {
+    background-color: #dc3545;
+}
+
+.button-group .reset {
+    background-color: #6c757d;
+}
+
+.course-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: left;
+    border-radius: 12px;
+    background-color: #f9f9ff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.course-heading {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4b4bff;
+    margin-bottom: 5px;
+}
+
+.course-subtext {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    background-color: #f2f4ff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.course-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.label {
+    font-weight: bold;
+    color: #4b4bff;
+}
+
+.students-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: #f9f9ff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.students-heading {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4b4bff;
+    margin-bottom: 5px;
+}
+
+.students-subtext {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.students-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #4b4bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.students-btn:hover {
+    background-color: #3a3edc;
+}
+
+.students-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.students-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+
+
+
+
+
+
+
+
+
